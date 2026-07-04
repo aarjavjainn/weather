@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter city name" class="inputbox">
+            <button class="searchbtn"><img src="asset/searchicon.png"></button>
+        </div>
+
+        <div class="error">
+            <h1>Sorry Location Not Found !!!</h1>
+            <img src="asset/404.png" alt="error" class="errorimg">
+        </div>
+
+        <div class="weatherbody">
+            <img src="asset/cloud.png" alt="cloud" class="weatherimg">
+
+                <div class="weatherbox">
+                    <p class="temp">0 °C</p>
+                    <p class="description">Light Rain</p>
+                </div>
+
+                <div class="weatherdetails">
+                    <div class="humidity"><i class="fa-sharp fa-solid fa-droplet"></i>
+                        <div class="text">
+                            <span id="humidity">45%</span>
+                            <p>Humidity</p>
+                        </div>
+                    </div>
+
+
+                    <div class="wind"><i class="fa-solid fa-wind"></i>
+                        <div class="text">
+                            <span id="windspeed">45 KM/H</span>
+                            <p>Wind Speed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <script src="script.js"></script>
+</body>
+
+</html>

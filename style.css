@@ -1,0 +1,136 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #5f9cff, #6dd5ed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Search */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.inputbox {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: #5f9cff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.search button img {
+    width: 18px;
+}
+
+/* Weather */
+.weatherbody {
+    text-align: center;
+    display: none;
+}
+
+/* 🔥 IMPORTANT: only target weather icon */
+.weatherimg {
+    width: 80px;
+    margin: 10px 0;
+}
+
+/* Temp */
+.temp {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* Description */
+.description {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+/* Details */
+.weatherdetails {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.humidity, .wind {
+    flex: 1;
+    min-width: 0;   /* 🔥 VERY IMPORTANT FIX */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f5f7ff;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+/* Icons */
+.humidity i, .wind i {
+    font-size: 20px;
+    color: #5f9cff;
+}
+
+/* Text */
+.text span {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.text p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* Error */
+.error {
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.errorimg {
+    width: 100px;
+    margin: 10px 0;
+}
+
+.error h1 {
+    color: red;
+    font-size: 16px;
+}
